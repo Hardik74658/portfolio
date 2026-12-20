@@ -47,819 +47,14 @@
     }
    ]
   },
-  "experience": {
-   "availability": "Currently at TCS · Building TheMediaLabz",
-   "items": [
-    {
-     "company": "Tata Consultancy Services (TCS)",
-     "description": [
-      "Working as a Cloud Technical Consultant on SAP, supporting SAP ERP systems and tools including DED, CLD and SPC.",
-      "Hands-on with SAP solutions: SAP S/4HANA, SAP Web Dispatcher and SAP Cloud Connector agents, including their installation and configuration.",
-      "Installing, configuring and administering Linux servers that host SAP workloads.",
-      "Became Team Lead within 3 months of joining: leading the team's day-to-day work and building real management and leadership skills."
-     ],
-     "duration": "Present",
-     "icon": "CloudIcon",
-     "id": "tcs",
-     "location": "India",
-     "role": "Assistant System Engineer Trainee",
-     "subtitle": "Cloud Technical Consultant (SAP) · Team Lead",
-     "tech": [
-      "SAP S/4HANA",
-      "SAP ERP",
-      "DED",
-      "CLD",
-      "SPC",
-      "SAP Web Dispatcher",
-      "SAP Cloud Connector",
-      "Linux",
-      "Team Leadership"
-     ],
-     "url": "",
-     "urlLabel": ""
-    },
-    {
-     "company": "TheMediaLabz",
-     "description": [
-      "Founded and run a branding, content and custom-web studio: logos, Instagram management, posters, reels, custom websites and AI agents.",
-      "Built a table-ordering system for Chai Kaapi Ahmedabad that takes UPI payments with zero gateway fees, plus their posters, creatives and reels.",
-      "Launched TheWedLabs, a wedding invitation website product with 50+ WedSites delivered.",
-      "Designed and built client sites such as an animated video-editor portfolio for Karan Suthar."
-     ],
-     "duration": "2026 – Present",
-     "icon": "SparklesIcon",
-     "id": "medialabz",
-     "location": "Ahmedabad, Gujarat",
-     "role": "Founder",
-     "subtitle": "",
-     "tech": [
-      "React",
-      "React Three Fiber",
-      "Firebase",
-      "Tailwind CSS",
-      "Motion",
-      "Branding",
-      "Video Editing"
-     ],
-     "url": "https://themedialabz.vercel.app/",
-     "urlLabel": "Visit TheMediaLabz"
-    },
-    {
-     "company": "Grownited Pvt. Ltd.",
-     "description": [
-      "Built a full-stack web application using FastAPI for backend services combined with modern frontend frameworks.",
-      "Contributed to Founders Nexus—a platform connecting startup founders with mentors, investors, and resources.",
-      "Maintenance of repos and deployment: Frontend Repo: foundersNexusFrontend, Backend Repo: foundersNexusBackend"
-     ],
-     "duration": "Jan 2025 – Apr 2025",
-     "icon": "CodeBracketIcon",
-     "id": "grownited-fs",
-     "location": "Ahmedabad, Gujarat",
-     "role": "Full Stack Developer Intern",
-     "subtitle": "",
-     "tech": [
-      "FastAPI",
-      "React",
-      "MongoDB",
-      "NextJS"
-     ],
-     "url": "https://foundersnexus.netlify.app/",
-     "urlLabel": "View Project"
-    },
-    {
-     "company": "Grownited Pvt. Ltd.",
-     "description": [
-      "Extracted and processed data from PDF orders using advanced Python scripting.",
-      "Analyzed sales trends, customer behavior, and product performance with Power BI and SQL.",
-      "Employed hypothesis testing and statistical analysis in Google Colab using Pandas and NumPy.",
-      "Streamlined workflows with JIRA and presented findings via a professionally designed React/NextJS website."
-     ],
-     "duration": "June 2024 – July 2024",
-     "icon": "ChartBarIcon",
-     "id": "grownited-da",
-     "location": "Ahmedabad, Gujarat",
-     "role": "Data Analyst Intern",
-     "subtitle": "",
-     "tech": [
-      "Python",
-      "Power BI",
-      "SQL",
-      "Pandas",
-      "NumPy",
-      "JIRA",
-      "React/NextJS"
-     ],
-     "url": "",
-     "urlLabel": ""
-    }
-   ]
-  },
   "footer": {
-   "copyright": "Hardik Songara. Crafted with care.",
-   "ctaLabel": "Say Hello",
    "eyebrow": "What's next",
+   "ctaLabel": "Say Hello",
    "headline": "Have an idea? Let's make it move.",
+   "copyright": "Hardik Songara. Crafted with care.",
    "marqueeText": "HARDIK SONGARA"
   },
-  "profile": {
-   "badgeLabel": "projects shipped",
-   "badgeValue": "17+",
-   "email": "hardik.songara.21549@gmail.com",
-   "eyebrow": "Cloud Technical Consultant @ TCS · Founder, TheMediaLabz",
-   "firstName": "Hardik",
-   "lastName": "Songara",
-   "location": "Ahmedabad, Gujarat, India",
-   "phone": "Available on request",
-   "portraitUrl": "/ProfilePic (2).png",
-   "resumeLabel": "Get Resume",
-   "resumeUrl": "https://res.cloudinary.com/dzt4vlcde/image/upload/v1747974219/Hardik_Songara_updated_ts8zh1.pdf",
-   "roles": [
-    "SAP Cloud Consultant",
-    "Team Lead",
-    "Software Engineer",
-    "Full-Stack Developer",
-    "Studio Founder"
-   ],
-   "tagline": "building scalable, human-centred products with React, FastAPI & data — obsessed with motion, detail and impact."
-  },
-  "projects": {
-   "filters": [
-    "All",
-    "Client Work",
-    "Resume Projects",
-    "Vibe Code",
-    "Web Development",
-    "Data Analysis",
-    "Full Stack"
-   ],
-   "initialCount": 4,
-   "items": [
-    {
-     "category": "client",
-     "demo": "https://themedialabz.vercel.app/",
-     "description": "My own branding, content and custom-web studio: a live agency site with a WebGL hero, glass UI and real client work.",
-     "features": [
-      "Interactive 3D hero built with React Three Fiber (chrome torus + distort blobs)",
-      "Services: branding, Instagram, posters, reels, custom websites and AI agents",
-      "Client showcase with embedded Instagram reels and a poster gallery",
-      "Fast, lazy-loaded WebGL with smooth scroll and reduced-motion support"
-     ],
-     "icon": "CubeIcon",
-     "id": 14,
-     "images": [
-      "/TheMediaLabz/hero.png",
-      "https://res.cloudinary.com/dzt4vlcde/image/upload/f_auto,q_auto/v1784439873/21ca0887-3c72-4000-b3a6-1b8ff67d675f_idxwsg.png"
-     ],
-     "longDescription": "TheMediaLabz is the creative and tech studio I founded and run hands-on. It brings brand identity, logo design, Instagram management, posters, reels and video editing, custom websites and custom AI agents together under one roof. I designed and built the agency site myself: a React Three Fiber hero with a chrome torus and distorted pop-colour blobs that follow the pointer, glassmorphic cards, Lenis smooth scroll, Motion reveals and a live showcase of the reels and posters we shipped for clients.",
-     "tags": [
-      "Founder",
-      "Client Work",
-      "Web Development"
-     ],
-     "technologies": [
-      "React",
-      "TypeScript",
-      "React Three Fiber",
-      "Three.js",
-      "Tailwind CSS",
-      "Motion",
-      "Lenis",
-      "Vercel"
-     ],
-     "title": "TheMediaLabz"
-    },
-    {
-     "category": "client",
-     "demo": "https://chai-kaapi-lake.vercel.app/",
-     "description": "A video-first digital menu and table-ordering system for a real cafe that takes payments without gateway fees.",
-     "features": [
-      "QR-per-table ordering with a cart and live order tracking",
-      "Direct UPI payments with locked amount: no gateway fees on any order",
-      "Realtime Order Desk for staff (accept, reject, confirm, serve) on Firebase",
-      "Video-first menu, dark mode, plus posters, IG creatives and reels for the brand"
-     ],
-     "icon": "CommandLineIcon",
-     "id": 15,
-     "images": [
-      "/ChaiKaapi/hero.png",
-      "https://res.cloudinary.com/dzt4vlcde/image/upload/f_auto,q_auto/v1784440000/chai-kaapi-ahmedabad_xlfqju.jpg"
-     ],
-     "longDescription": "Built through TheMediaLabz for Chai Kaapi, a cafe in Ahmedabad. Customers scan a table QR code, browse a video-first menu, build a cart and pay through a direct UPI link with the amount and order code locked in, so the cafe pays zero payment-gateway fees. Staff verify and manage every order live on an Order Desk dashboard backed by Firebase. We also ran the cafe's content: branding posters, deal-of-the-day Instagram creatives and promo reels shot and edited in-house.",
-     "tags": [
-      "Client Work",
-      "Full Stack",
-      "Web Development"
-     ],
-     "technologies": [
-      "JavaScript",
-      "HTML/CSS",
-      "Firebase",
-      "Firestore",
-      "UPI",
-      "Motion",
-      "Cloudinary",
-      "Vercel"
-     ],
-     "title": "Chai Kaapi Ahmedabad"
-    },
-    {
-     "category": "client",
-     "demo": "https://thewedlabs.app",
-     "description": "A product for premium online wedding invitation websites: templates from ₹999 and fully custom WedSites.",
-     "features": [
-      "Template WedSites from ₹999, custom designs from ₹2,499",
-      "Love story timeline, event schedule, photo gallery and countdown",
-      "RSVP via WhatsApp or Google Sheets, custom domain support",
-      "50+ WedSites delivered, ready in 24 to 48 hours"
-     ],
-     "icon": "PresentationChartLineIcon",
-     "id": 16,
-     "images": [
-      "/TheWedLabs/hero.png",
-      "/TheWedLabs/image.png"
-     ],
-     "longDescription": "TheWedLabs is a TheMediaLabz product that turns our template craft into a business. Couples pick a mobile-first wedding invitation website (Royal Indian, Modern Fun, Blossom Romance and more) or order a fully custom one, share their story, photos and event details, and get a personal link to send to guests. Sites include a love story timeline, event schedule, photo gallery, countdowns and RSVP through WhatsApp or Google Sheets. 50+ WedSites have been delivered so far.",
-     "tags": [
-      "Product",
-      "Client Work",
-      "Web Development"
-     ],
-     "technologies": [
-      "React",
-      "JavaScript",
-      "Tailwind CSS",
-      "Animations",
-      "Google Sheets"
-     ],
-     "title": "TheWedLabs"
-    },
-    {
-     "category": "client",
-     "demo": "https://karansuthar-portfolio.netlify.app/",
-     "description": "A playful, heavily animated portfolio for a video editor, styled like an editing timeline.",
-     "features": [
-      "Editing-timeline animation with tracks, J-cuts, L-cuts and razor edits",
-      "Hover-to-preview, click-to-watch video grid",
-      "Short-form, long-form, motion graphics and AI content sections",
-      "Rendering preloader, marquees and hand-drawn doodle accents"
-     ],
-     "icon": "CubeIcon",
-     "id": 17,
-     "images": [
-      "/KaranPortfolio/hero.png"
-     ],
-     "longDescription": "A portfolio site for Karan Suthar, a video editor, motion designer and visual storyteller from Gujarat. The whole experience borrows from an editing suite: a \"rendering\" preloader, a retro TV hero, a live timeline with V1 to V3 and A1 to A3 tracks that plays out J-cuts, L-cuts and razor edits, and hover-to-preview reels. Work is organised into short-form, long-form, motion graphics and AI content, followed by a client wall (EMPOWRD AI, Zed Talks, MatchKut Studio).",
-     "tags": [
-      "Client Work",
-      "Animation",
-      "Web Development"
-     ],
-     "technologies": [
-      "React",
-      "Vite",
-      "CSS Animations",
-      "JavaScript",
-      "Netlify"
-     ],
-     "title": "Karan Suthar: Video Editor Portfolio"
-    },
-    {
-     "backendRepo": "https://github.com/Hardik74658/foundersNexusBackend",
-     "category": "resume",
-     "demo": "https://foundersnexus.netlify.app/",
-     "description": "A full-stack platform connecting startup founders with mentors, investors, and resources.",
-     "features": [
-      "Backend services implemented with FastAPI",
-      "Modern frontend with responsive design",
-      "Connection platform for startup ecosystem",
-      "Repository maintenance and deployment"
-     ],
-     "github": "https://github.com/Hardik74658/foundersNexusFrontend",
-     "icon": "CpuChipIcon",
-     "id": 1,
-     "images": [
-      "/foundersNexus/Screenshot 2025-04-23 234204.png",
-      "/foundersNexus/Screenshot 2025-04-23 235410.png"
-     ],
-     "longDescription": "Built during my internship at Grownited Pvt. Ltd., Founders Nexus is a comprehensive platform designed to connect startup founders with mentors, investors, and essential resources. Implemented with FastAPI for backend services and modern frontend frameworks, this project involved development, maintenance, and deployment of both frontend and backend repositories.",
-     "tags": [
-      "Full Stack",
-      "FastAPI",
-      "Web Development"
-     ],
-     "technologies": [
-      "FastAPI",
-      "React",
-      "Python",
-      "JavaScript",
-      "HTML/CSS"
-     ],
-     "title": "Founders Nexus"
-    },
-    {
-     "category": "resume",
-     "demo": "#",
-     "description": "Comprehensive data analysis project focusing on sales trends, customer behavior, and product performance.",
-     "features": [
-      "PDF data extraction with Python",
-      "Sales trend analysis with Power BI and SQL",
-      "Statistical analysis with Pandas and NumPy",
-      "Workflow optimization with JIRA"
-     ],
-     "github": "https://github.com/Hardik74658/Internship_Project_Herbalife_Neutrition_Sales_Analysis_2022-2024",
-     "icon": "ChartBarIcon",
-     "id": 2,
-     "images": [
-      "/DataAnalysis/data_extraction_script.webp",
-      "/DataAnalysis/image.png"
-     ],
-     "longDescription": "During my Data Analyst internship at Grownited Pvt. Ltd., I extracted and processed data from PDF orders using advanced Python scripting. The project involved analyzing sales trends, customer behavior, and product performance with Power BI and SQL. I employed hypothesis testing and statistical analysis in Google Colab using Pandas and NumPy, and streamlined workflows with JIRA while presenting findings via a professionally designed React/NextJS website.",
-     "tags": [
-      "Data Analysis",
-      "Power BI",
-      "Python"
-     ],
-     "technologies": [
-      "Python",
-      "Pandas",
-      "NumPy",
-      "Power BI",
-      "SQL",
-      "React/NextJS",
-      "JIRA"
-     ],
-     "title": "Data Analysis for Sales Optimization"
-    },
-    {
-     "category": "resume",
-     "demo": "https://neighbourly-connect.vercel.app",
-     "description": "A neighborhood service aggregator connecting local service providers with households.",
-     "features": [
-      "Responsive and modern UI design",
-      "User authentication integration",
-      "RESTful API calls for dynamic content",
-      "Service provider listings and search functionality"
-     ],
-     "github": "https://github.com/Hardik74658/my-app",
-     "icon": "ServerIcon",
-     "id": 3,
-     "images": [
-      "/neighbourlyConnect/hero.png",
-      "/neighbourlyConnect/image.png"
-     ],
-     "longDescription": "Neighbourly Connect is a frontend development project designed to connect local service providers with households in a community. The platform serves as an aggregator for neighborhood services, making it easier for residents to find reliable local help for various needs. Built with NextJS, HTML, CSS, and JavaScript, the application features a responsive and modern UI with user authentication and RESTful API integration.",
-     "tags": [
-      "Web Development",
-      "NextJS",
-      "Frontend"
-     ],
-     "technologies": [
-      "NextJS",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "RESTful API"
-     ],
-     "title": "Neighbourly Connect"
-    },
-    {
-     "category": "resume",
-     "demo": "#",
-     "description": "An application helping users locate nearby e-waste recycling facilities using ReactJS.",
-     "features": [
-      "Facility locator with mapping integration",
-      "State management with React Context",
-      "Smooth navigation and routing",
-      "Responsive design for all devices"
-     ],
-     "github": "https://github.com/Hardik74658/E_Waste_Managemet/tree/main",
-     "icon": "PresentationChartLineIcon",
-     "id": 4,
-     "images": [
-      "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
-     ],
-     "longDescription": "The E-Waste Management Facility Locator is designed to address the growing challenge of electronic waste disposal by helping users find nearby recycling facilities. Built with ReactJS, the application features an intuitive user interface that makes it easy to search for and locate e-waste recycling centers. The project implements state management via React Context and smooth routing for an enhanced user experience.",
-     "tags": [
-      "ReactJS",
-      "State Management",
-      "UI/UX"
-     ],
-     "technologies": [
-      "ReactJS",
-      "React Context",
-      "JavaScript",
-      "HTML/CSS"
-     ],
-     "title": "E-Waste Management Facility Locator"
-    },
-    {
-     "category": "resume",
-     "demo": "#",
-     "description": "A clone of Zerodha's trading platform with a focus on user interface and functionality.",
-     "features": [
-      "Detailed UI matching Zerodha's Kite platform",
-      "Dashboard with market overview",
-      "Interactive charts and visualizations",
-      "Responsive design for all devices"
-     ],
-     "github": "https://github.com/Hardik74658/ZerodhaClone",
-     "icon": "ChartBarIcon",
-     "id": 5,
-     "images": [
-      "/ZerodhaClone/hero.png",
-      "/ZerodhaClone/image.png"
-     ],
-     "longDescription": "This project is a clone of Zerodha's popular trading platform, Kite. The frontend has been implemented to closely match the original interface, featuring dashboards, charts, and trading tools. The backend part is currently under development to add real functionality to the interface.",
-     "tags": [
-      "Frontend",
-      "UI/UX",
-      "Trading Platform"
-     ],
-     "technologies": [
-      "React",
-      "JavaScript",
-      "CSS",
-      "HTML"
-     ],
-     "title": "Zerodha Kite Clone"
-    },
-    {
-     "category": "vibe",
-     "demo": "https://irctc-modified.netlify.app",
-     "description": "A vibe code project aimed at improving the original IRCTC UI design with modern components and streamlined navigation.",
-     "features": [
-      "Improved booking flow and user experience",
-      "Modern UI components and design system",
-      "Streamlined navigation structure",
-      "Enhanced mobile experience"
-     ],
-     "github": "https://github.com/Hardik74658/irctc-clone",
-     "icon": "CommandLineIcon",
-     "id": 6,
-     "images": [
-      "/IRCTCModified/hero.png",
-      "/IRCTCModified/image.png"
-     ],
-     "longDescription": "IRCTC Modified UI is a vibe code project using Lovable and Copilot aimed at improving the original Indian Railway Catering and Tourism Corporation (IRCTC) user interface. The project focuses on enhancing user experience with modern components, intuitive layouts, and streamlined navigation to make the booking process more efficient and user-friendly.",
-     "tags": [
-      "UI/UX",
-      "Frontend",
-      "Vibe Code"
-     ],
-     "technologies": [
-      "React",
-      "CSS",
-      "JavaScript",
-      "Lovable",
-      "Copilot"
-     ],
-     "title": "IRCTC Modified UI"
-    },
-    {
-     "category": "vibe",
-     "demo": "https://portfolio-projects-gallery.netlify.app",
-     "description": "An online portfolio gallery developed with Lovable, enhanced by ChatGPT-generated insights and custom tweaks.",
-     "features": [
-      "Modern gallery layout and animations",
-      "Project filtering and sorting options",
-      "Detailed project view with rich media support",
-      "Responsive design for all devices"
-     ],
-     "github": "https://github.com/Hardik74658/PortfolioGallery",
-     "icon": "CubeIcon",
-     "id": 7,
-     "images": [
-      "/PortfolioGalley/hero.png",
-      "/PortfolioGalley/image.png"
-     ],
-     "longDescription": "Portfolio Gallery Showcase is an online gallery platform developed with Lovable and enhanced by ChatGPT-generated insights and custom tweaks. The project showcases a curated collection of various works in a modern, user-friendly layout, with features like filtering, sorting, and detailed view options to provide an optimal viewing experience.",
-     "tags": [
-      "Web Development",
-      "Gallery",
-      "Vibe Code"
-     ],
-     "technologies": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Lovable",
-      "ChatGPT"
-     ],
-     "title": "Portfolio Gallery Showcase"
-    },
-    {
-     "category": "vibe",
-     "demo": "https://passport-seva-clone.netlify.app/",
-     "description": "A redesigned and modernized version of the Passport Seva government portal.",
-     "features": [
-      "Modernized user interface",
-      "Streamlined application process",
-      "Improved form accessibility",
-      "Mobile-responsive design"
-     ],
-     "github": "https://github.com/Hardik74658/passport-seva-clone",
-     "icon": "DocumentTextIcon",
-     "id": 8,
-     "images": [
-      "/PassportSevaClone/hero.png",
-      "/PassportSevaClone/image.png"
-     ],
-     "longDescription": "This project is a vibe-coded clone of the Indian Passport Seva portal with a focus on improved user experience, modern design, and streamlined navigation. The interface maintains the functionality of the original portal while enhancing visual appeal and usability for passport application services.",
-     "tags": [
-      "UI/UX",
-      "Government Portal",
-      "Vibe Code"
-     ],
-     "technologies": [
-      "React",
-      "CSS",
-      "JavaScript",
-      "Vibe Code"
-     ],
-     "title": "Passport Seva Clone"
-    },
-    {
-     "category": "vibe",
-     "demo": "https://quantamvista.netlify.app/",
-     "description": "Beautiful animated landing page for businesses or startups with dynamic visual elements.",
-     "features": [
-      "Smooth scroll animations",
-      "Dynamic visual elements",
-      "Modern design language",
-      "Performance-optimized animations"
-     ],
-     "github": "https://github.com/Hardik74658/quantum-vista-glow-main",
-     "icon": "CpuChipIcon",
-     "id": 9,
-     "images": [
-      "/QuantamVista/hero.png",
-      "/QuantamVista/image.png"
-     ],
-     "longDescription": "Quantum Vista is an elegantly designed, visually stunning landing page template for modern businesses and startups. Featuring smooth animations, engaging visual elements, and an optimized user experience, this project demonstrates advanced frontend techniques and creative design approaches.",
-     "tags": [
-      "Animation",
-      "Landing Page",
-      "Vibe Code"
-     ],
-     "technologies": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "GSAP",
-      "ScrollTrigger"
-     ],
-     "title": "Quantum Vista"
-    },
-    {
-     "category": "vibe",
-     "demo": "https://pixel-pro-vibe-coded.netlify.app/",
-     "description": "Design a retro-style platform with pixel art and collectible items e-commerce store.",
-     "features": [
-      "Pixel art design elements",
-      "Product gallery with filtering",
-      "Collection showcase",
-      "Nostalgic user interface"
-     ],
-     "github": "https://github.com/Hardik74658/pixel-retro-collectible-haven-vibe-coded",
-     "icon": "ShieldCheckIcon",
-     "id": 10,
-     "images": [
-      "/PixelCollectibleEcommerse/hero.png",
-      "/PixelCollectibleEcommerse/image.png"
-     ],
-     "longDescription": "Pixel Retro Collectible Haven is a uniquely designed e-commerce platform that celebrates pixel art and retro collectibles. The website features a nostalgic design language while maintaining modern e-commerce functionality, creating a seamless shopping experience for collectible enthusiasts.",
-     "tags": [
-      "E-commerce",
-      "Pixel Art",
-      "Vibe Code"
-     ],
-     "technologies": [
-      "React",
-      "CSS",
-      "JavaScript",
-      "Vibe Code"
-     ],
-     "title": "Pixel Retro Collectible Haven"
-    },
-    {
-     "category": "vibe",
-     "demo": "https://connectprovibecoded.netlify.app/",
-     "description": "Create a profile-focused app for professional networking and job posts.",
-     "features": [
-      "Enhanced profile UI",
-      "Simplified networking features",
-      "Improved job listing interface",
-      "Modern feed design"
-     ],
-     "github": "https://github.com/Hardik74658/ConnectPro---Vibe-Coded--",
-     "icon": "ServerIcon",
-     "id": 11,
-     "images": [
-      "/ConnectPro/UserDashboard.png",
-      "/ConnectPro/Recruiterdashboard.png"
-     ],
-     "longDescription": "ConnectPro is a reimagined professional networking platform inspired by LinkedIn but with a fresh design approach. The platform focuses on clean profile presentations, enhanced networking features, and an improved job posting experience, all wrapped in a modern, intuitive interface.",
-     "tags": [
-      "Social Networking",
-      "Professional",
-      "Vibe Code"
-     ],
-     "technologies": [
-      "React",
-      "CSS",
-      "JavaScript",
-      "Vibe Code"
-     ],
-     "title": "ConnectPro - LinkedIn Redesigned"
-    },
-    {
-     "category": "vibe",
-     "demo": "https://jade-rolypoly-3ecaf6.netlify.app/",
-     "description": "Design a minimalist messaging app with group chats and media sharing.",
-     "features": [
-      "Minimalist message interface",
-      "Streamlined group chats",
-      "Clean media sharing experience",
-      "Responsive design across devices"
-     ],
-     "github": "https://github.com/Hardik74658/UpVote-Vibe-Coded-UI",
-     "icon": "CommandLineIcon",
-     "id": 12,
-     "images": [
-      "/UpVote/image.png",
-      "/UpVote/profile.png"
-     ],
-     "longDescription": "UpVote presents a fresh take on social media interfaces with a minimalist approach to messaging and content sharing. The platform features clean group chat functionality, streamlined media sharing, and an uncluttered interface that prioritizes content and conversation flow.",
-     "tags": [
-      "Social Media",
-      "Messaging",
-      "Vibe Code"
-     ],
-     "technologies": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Vibe Code"
-     ],
-     "title": "UpVote - Social Media UI"
-    },
-    {
-     "category": "basic",
-     "demo": "#",
-     "description": "A clean, simple landing page for an educational platform built with basic HTML and CSS.",
-     "features": [
-      "Clean, responsive design",
-      "Course showcase sections",
-      "Instructor profiles",
-      "Basic CSS animations"
-     ],
-     "github": "https://github.com/Hardik74658/skillshare",
-     "icon": "DocumentTextIcon",
-     "id": 13,
-     "images": [
-      "/skillshare/hero.png",
-      "/skillshare/image.png"
-     ],
-     "longDescription": "This project showcases the fundamentals of web development with a clean landing page for an educational platform similar to Skillshare. Built using basic HTML and CSS without frameworks, it demonstrates core web development skills and responsive design techniques.",
-     "tags": [
-      "HTML",
-      "CSS",
-      "Educational"
-     ],
-     "technologies": [
-      "HTML",
-      "CSS"
-     ],
-     "title": "Skillshare Landing Page"
-    }
-   ]
-  },
-  "sections": {
-   "about": {
-    "eyebrow": "About Me",
-    "lede": "A closer look at how I think, build and grow.",
-    "title": "Engineering with empathy, shipping with intent",
-    "visible": true
-   },
-   "contact": {
-    "eyebrow": "Contact",
-    "lede": "Have a project in mind or want to collaborate? Drop me a message — I'll get back to you soon.",
-    "title": "Let's build something great",
-    "visible": true
-   },
-   "experience": {
-    "eyebrow": "Experience",
-    "lede": "From SAP cloud consulting and team leadership at TCS to founding my own studio.",
-    "title": "Where I've made an impact",
-    "visible": true
-   },
-   "projects": {
-    "eyebrow": "Selected Work",
-    "lede": "Technical depth, creative problem-solving and obsessive attention to detail.",
-    "title": "Projects with craft in every pixel",
-    "visible": true
-   },
-   "skills": {
-    "eyebrow": "Toolkit",
-    "lede": "SAP cloud, full-stack engineering, data and leadership: one coherent toolkit.",
-    "title": "Skills that turn ideas into products",
-    "visible": true
-   }
-  },
   "skills": {
-   "categories": [
-    {
-     "icon": "CloudIcon",
-     "items": [
-      "SAP S/4HANA",
-      "SAP ERP (DED, CLD, SPC)",
-      "SAP Web Dispatcher",
-      "SAP Cloud Connector",
-      "SAP Installations",
-      "Linux Server"
-     ],
-     "title": "SAP & Cloud",
-     "wide": true
-    },
-    {
-     "icon": "UserGroupIcon",
-     "items": [
-      "Team Leadership",
-      "People Management",
-      "Stakeholder Communication"
-     ],
-     "title": "Leadership",
-     "wide": false
-    },
-    {
-     "icon": "CodeBracketIcon",
-     "items": [
-      "Java",
-      "Python",
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-     ],
-     "title": "Programming Languages",
-     "wide": true
-    },
-    {
-     "icon": "CpuChipIcon",
-     "items": [
-      "Bootstrap",
-      "Flask",
-      "React",
-      "FastAPI",
-      "Three.js / R3F",
-      "Firebase"
-     ],
-     "title": "Frameworks",
-     "wide": false
-    },
-    {
-     "icon": "ChartBarIcon",
-     "items": [
-      "Power BI",
-      "Excel"
-     ],
-     "title": "Data Visualization",
-     "wide": false
-    },
-    {
-     "icon": "CubeIcon",
-     "items": [
-      "NumPy",
-      "pandas",
-      "scikit-learn",
-      "Streamlit"
-     ],
-     "title": "ML Libraries",
-     "wide": false
-    },
-    {
-     "icon": "ServerStackIcon",
-     "items": [
-      "MongoDB",
-      "MySQL"
-     ],
-     "title": "Databases",
-     "wide": false
-    },
-    {
-     "icon": "AcademicCapIcon",
-     "items": [
-      "Strategy & Roadmapping",
-      "Agile & Scrum",
-      "User Research & UX Thinking",
-      "A/B Testing",
-      "SQL for Analytics",
-      "Data Storytelling"
-     ],
-     "title": "Product & Analytical Skills",
-     "wide": true
-    }
-   ],
    "marquee": [
     "SAP S/4HANA",
     "SAP Cloud Connector",
@@ -877,26 +72,831 @@
     "NumPy",
     "Excel",
     "Bootstrap"
+   ],
+   "categories": [
+    {
+     "icon": "CloudIcon",
+     "wide": true,
+     "items": [
+      "SAP S/4HANA",
+      "SAP ERP (DED, CLD, SPC)",
+      "SAP Web Dispatcher",
+      "SAP Cloud Connector",
+      "SAP Installations",
+      "Linux Server"
+     ],
+     "title": "SAP & Cloud"
+    },
+    {
+     "icon": "UserGroupIcon",
+     "wide": false,
+     "items": [
+      "Team Leadership",
+      "People Management",
+      "Stakeholder Communication"
+     ],
+     "title": "Leadership"
+    },
+    {
+     "icon": "CodeBracketIcon",
+     "wide": true,
+     "items": [
+      "Java",
+      "Python",
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+     ],
+     "title": "Programming Languages"
+    },
+    {
+     "icon": "CpuChipIcon",
+     "wide": false,
+     "items": [
+      "Bootstrap",
+      "Flask",
+      "React",
+      "FastAPI",
+      "Three.js / R3F",
+      "Firebase"
+     ],
+     "title": "Frameworks"
+    },
+    {
+     "icon": "ChartBarIcon",
+     "wide": false,
+     "items": [
+      "Power BI",
+      "Excel"
+     ],
+     "title": "Data Visualization"
+    },
+    {
+     "icon": "CubeIcon",
+     "wide": false,
+     "items": [
+      "NumPy",
+      "pandas",
+      "scikit-learn",
+      "Streamlit"
+     ],
+     "title": "ML Libraries"
+    },
+    {
+     "icon": "ServerStackIcon",
+     "wide": false,
+     "items": [
+      "MongoDB",
+      "MySQL"
+     ],
+     "title": "Databases"
+    },
+    {
+     "icon": "AcademicCapIcon",
+     "wide": true,
+     "items": [
+      "Strategy & Roadmapping",
+      "Agile & Scrum",
+      "User Research & UX Thinking",
+      "A/B Testing",
+      "SQL for Analytics",
+      "Data Storytelling"
+     ],
+     "title": "Product & Analytical Skills"
+    }
    ]
+  },
+  "profile": {
+   "email": "hardik.songara.21549@gmail.com",
+   "phone": "Available on request",
+   "roles": [
+    "SAP Cloud Consultant",
+    "Team Lead",
+    "Software Engineer",
+    "Full-Stack Developer",
+    "Studio Founder"
+   ],
+   "eyebrow": "Cloud Technical Consultant @ TCS · Founder, TheMediaLabz",
+   "tagline": "building scalable, human-centred products with React, FastAPI & data — obsessed with motion, detail and impact.",
+   "lastName": "Songara",
+   "location": "Ahmedabad, Gujarat, India",
+   "firstName": "Hardik",
+   "resumeUrl": "https://res.cloudinary.com/dzt4vlcde/image/upload/v1747974219/Hardik_Songara_updated_ts8zh1.pdf",
+   "badgeLabel": "projects shipped",
+   "badgeValue": "17+",
+   "portraitUrl": "/portrait.jpg",
+   "resumeLabel": "Get Resume"
   },
   "socials": [
    {
-    "name": "GitHub",
-    "url": "https://github.com/Hardik74658"
+    "url": "https://github.com/Hardik74658",
+    "name": "GitHub"
    },
    {
-    "name": "LinkedIn",
-    "url": "https://in.linkedin.com/in/hardik21549"
+    "url": "https://in.linkedin.com/in/hardik21549",
+    "name": "LinkedIn"
    },
    {
-    "name": "Twitter",
-    "url": "https://twitter.com/kano746581"
+    "url": "https://twitter.com/kano746581",
+    "name": "Twitter"
    },
    {
-    "name": "Instagram",
-    "url": "https://instagram.com/hardik_21549"
+    "url": "https://instagram.com/hardik_21549",
+    "name": "Instagram"
    }
-  ]
+  ],
+  "projects": {
+   "items": [
+    {
+     "id": 14,
+     "demo": "https://themedialabz.vercel.app/",
+     "icon": "CubeIcon",
+     "tags": [
+      "Founder",
+      "Client Work",
+      "Web Development"
+     ],
+     "title": "TheMediaLabz",
+     "images": [
+      "/TheMediaLabz/hero.png",
+      "https://res.cloudinary.com/dzt4vlcde/image/upload/f_auto,q_auto/v1784439873/21ca0887-3c72-4000-b3a6-1b8ff67d675f_idxwsg.png"
+     ],
+     "category": "client",
+     "features": [
+      "Interactive 3D hero built with React Three Fiber (chrome torus + distort blobs)",
+      "Services: branding, Instagram, posters, reels, custom websites and AI agents",
+      "Client showcase with embedded Instagram reels and a poster gallery",
+      "Fast, lazy-loaded WebGL with smooth scroll and reduced-motion support"
+     ],
+     "description": "My own branding, content and custom-web studio: a live agency site with a WebGL hero, glass UI and real client work.",
+     "technologies": [
+      "React",
+      "TypeScript",
+      "React Three Fiber",
+      "Three.js",
+      "Tailwind CSS",
+      "Motion",
+      "Lenis",
+      "Vercel"
+     ],
+     "longDescription": "TheMediaLabz is the creative and tech studio I founded and run hands-on. It brings brand identity, logo design, Instagram management, posters, reels and video editing, custom websites and custom AI agents together under one roof. I designed and built the agency site myself: a React Three Fiber hero with a chrome torus and distorted pop-colour blobs that follow the pointer, glassmorphic cards, Lenis smooth scroll, Motion reveals and a live showcase of the reels and posters we shipped for clients."
+    },
+    {
+     "id": 15,
+     "demo": "https://chai-kaapi-lake.vercel.app/",
+     "icon": "CommandLineIcon",
+     "tags": [
+      "Client Work",
+      "Full Stack",
+      "Web Development"
+     ],
+     "title": "Chai Kaapi Ahmedabad",
+     "images": [
+      "/ChaiKaapi/hero.png",
+      "https://res.cloudinary.com/dzt4vlcde/image/upload/f_auto,q_auto/v1784440000/chai-kaapi-ahmedabad_xlfqju.jpg"
+     ],
+     "category": "client",
+     "features": [
+      "QR-per-table ordering with a cart and live order tracking",
+      "Direct UPI payments with locked amount: no gateway fees on any order",
+      "Realtime Order Desk for staff (accept, reject, confirm, serve) on Firebase",
+      "Video-first menu, dark mode, plus posters, IG creatives and reels for the brand"
+     ],
+     "description": "A video-first digital menu and table-ordering system for a real cafe that takes payments without gateway fees.",
+     "technologies": [
+      "JavaScript",
+      "HTML/CSS",
+      "Firebase",
+      "Firestore",
+      "UPI",
+      "Motion",
+      "Cloudinary",
+      "Vercel"
+     ],
+     "longDescription": "Built through TheMediaLabz for Chai Kaapi, a cafe in Ahmedabad. Customers scan a table QR code, browse a video-first menu, build a cart and pay through a direct UPI link with the amount and order code locked in, so the cafe pays zero payment-gateway fees. Staff verify and manage every order live on an Order Desk dashboard backed by Firebase. We also ran the cafe's content: branding posters, deal-of-the-day Instagram creatives and promo reels shot and edited in-house."
+    },
+    {
+     "id": 16,
+     "demo": "https://thewedlabs.app",
+     "icon": "PresentationChartLineIcon",
+     "tags": [
+      "Product",
+      "Client Work",
+      "Web Development"
+     ],
+     "title": "TheWedLabs",
+     "images": [
+      "/TheWedLabs/hero.png",
+      "/TheWedLabs/image.png"
+     ],
+     "category": "client",
+     "features": [
+      "Template WedSites from ₹999, custom designs from ₹2,499",
+      "Love story timeline, event schedule, photo gallery and countdown",
+      "RSVP via WhatsApp or Google Sheets, custom domain support",
+      "50+ WedSites delivered, ready in 24 to 48 hours"
+     ],
+     "description": "A product for premium online wedding invitation websites: templates from ₹999 and fully custom WedSites.",
+     "technologies": [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "Animations",
+      "Google Sheets"
+     ],
+     "longDescription": "TheWedLabs is a TheMediaLabz product that turns our template craft into a business. Couples pick a mobile-first wedding invitation website (Royal Indian, Modern Fun, Blossom Romance and more) or order a fully custom one, share their story, photos and event details, and get a personal link to send to guests. Sites include a love story timeline, event schedule, photo gallery, countdowns and RSVP through WhatsApp or Google Sheets. 50+ WedSites have been delivered so far."
+    },
+    {
+     "id": 17,
+     "demo": "https://karansuthar-portfolio.netlify.app/",
+     "icon": "CubeIcon",
+     "tags": [
+      "Client Work",
+      "Animation",
+      "Web Development"
+     ],
+     "title": "Karan Suthar: Video Editor Portfolio",
+     "images": [
+      "/KaranPortfolio/hero.png"
+     ],
+     "category": "client",
+     "features": [
+      "Editing-timeline animation with tracks, J-cuts, L-cuts and razor edits",
+      "Hover-to-preview, click-to-watch video grid",
+      "Short-form, long-form, motion graphics and AI content sections",
+      "Rendering preloader, marquees and hand-drawn doodle accents"
+     ],
+     "description": "A playful, heavily animated portfolio for a video editor, styled like an editing timeline.",
+     "technologies": [
+      "React",
+      "Vite",
+      "CSS Animations",
+      "JavaScript",
+      "Netlify"
+     ],
+     "longDescription": "A portfolio site for Karan Suthar, a video editor, motion designer and visual storyteller from Gujarat. The whole experience borrows from an editing suite: a \"rendering\" preloader, a retro TV hero, a live timeline with V1 to V3 and A1 to A3 tracks that plays out J-cuts, L-cuts and razor edits, and hover-to-preview reels. Work is organised into short-form, long-form, motion graphics and AI content, followed by a client wall (EMPOWRD AI, Zed Talks, MatchKut Studio)."
+    },
+    {
+     "id": 1,
+     "demo": "https://foundersnexus.netlify.app/",
+     "icon": "CpuChipIcon",
+     "tags": [
+      "Full Stack",
+      "FastAPI",
+      "Web Development"
+     ],
+     "title": "Founders Nexus",
+     "github": "https://github.com/Hardik74658/foundersNexusFrontend",
+     "images": [
+      "/foundersNexus/Screenshot 2025-04-23 234204.png",
+      "/foundersNexus/Screenshot 2025-04-23 235410.png"
+     ],
+     "category": "resume",
+     "features": [
+      "Backend services implemented with FastAPI",
+      "Modern frontend with responsive design",
+      "Connection platform for startup ecosystem",
+      "Repository maintenance and deployment"
+     ],
+     "backendRepo": "https://github.com/Hardik74658/foundersNexusBackend",
+     "description": "A full-stack platform connecting startup founders with mentors, investors, and resources.",
+     "technologies": [
+      "FastAPI",
+      "React",
+      "Python",
+      "JavaScript",
+      "HTML/CSS"
+     ],
+     "longDescription": "Built during my internship at Grownited Pvt. Ltd., Founders Nexus is a comprehensive platform designed to connect startup founders with mentors, investors, and essential resources. Implemented with FastAPI for backend services and modern frontend frameworks, this project involved development, maintenance, and deployment of both frontend and backend repositories."
+    },
+    {
+     "id": 2,
+     "demo": "#",
+     "icon": "ChartBarIcon",
+     "tags": [
+      "Data Analysis",
+      "Power BI",
+      "Python"
+     ],
+     "title": "Data Analysis for Sales Optimization",
+     "github": "https://github.com/Hardik74658/Internship_Project_Herbalife_Neutrition_Sales_Analysis_2022-2024",
+     "images": [
+      "/DataAnalysis/data_extraction_script.webp",
+      "/DataAnalysis/image.png"
+     ],
+     "category": "resume",
+     "features": [
+      "PDF data extraction with Python",
+      "Sales trend analysis with Power BI and SQL",
+      "Statistical analysis with Pandas and NumPy",
+      "Workflow optimization with JIRA"
+     ],
+     "description": "Comprehensive data analysis project focusing on sales trends, customer behavior, and product performance.",
+     "technologies": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Power BI",
+      "SQL",
+      "React/NextJS",
+      "JIRA"
+     ],
+     "longDescription": "During my Data Analyst internship at Grownited Pvt. Ltd., I extracted and processed data from PDF orders using advanced Python scripting. The project involved analyzing sales trends, customer behavior, and product performance with Power BI and SQL. I employed hypothesis testing and statistical analysis in Google Colab using Pandas and NumPy, and streamlined workflows with JIRA while presenting findings via a professionally designed React/NextJS website."
+    },
+    {
+     "id": 3,
+     "demo": "https://neighbourly-connect.vercel.app",
+     "icon": "ServerIcon",
+     "tags": [
+      "Web Development",
+      "NextJS",
+      "Frontend"
+     ],
+     "title": "Neighbourly Connect",
+     "github": "https://github.com/Hardik74658/my-app",
+     "images": [
+      "/neighbourlyConnect/hero.png",
+      "/neighbourlyConnect/image.png"
+     ],
+     "category": "resume",
+     "features": [
+      "Responsive and modern UI design",
+      "User authentication integration",
+      "RESTful API calls for dynamic content",
+      "Service provider listings and search functionality"
+     ],
+     "description": "A neighborhood service aggregator connecting local service providers with households.",
+     "technologies": [
+      "NextJS",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "RESTful API"
+     ],
+     "longDescription": "Neighbourly Connect is a frontend development project designed to connect local service providers with households in a community. The platform serves as an aggregator for neighborhood services, making it easier for residents to find reliable local help for various needs. Built with NextJS, HTML, CSS, and JavaScript, the application features a responsive and modern UI with user authentication and RESTful API integration."
+    },
+    {
+     "id": 4,
+     "demo": "#",
+     "icon": "PresentationChartLineIcon",
+     "tags": [
+      "ReactJS",
+      "State Management",
+      "UI/UX"
+     ],
+     "title": "E-Waste Management Facility Locator",
+     "github": "https://github.com/Hardik74658/E_Waste_Managemet/tree/main",
+     "images": [
+      "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+     ],
+     "category": "resume",
+     "features": [
+      "Facility locator with mapping integration",
+      "State management with React Context",
+      "Smooth navigation and routing",
+      "Responsive design for all devices"
+     ],
+     "description": "An application helping users locate nearby e-waste recycling facilities using ReactJS.",
+     "technologies": [
+      "ReactJS",
+      "React Context",
+      "JavaScript",
+      "HTML/CSS"
+     ],
+     "longDescription": "The E-Waste Management Facility Locator is designed to address the growing challenge of electronic waste disposal by helping users find nearby recycling facilities. Built with ReactJS, the application features an intuitive user interface that makes it easy to search for and locate e-waste recycling centers. The project implements state management via React Context and smooth routing for an enhanced user experience."
+    },
+    {
+     "id": 5,
+     "demo": "#",
+     "icon": "ChartBarIcon",
+     "tags": [
+      "Frontend",
+      "UI/UX",
+      "Trading Platform"
+     ],
+     "title": "Zerodha Kite Clone",
+     "github": "https://github.com/Hardik74658/ZerodhaClone",
+     "images": [
+      "/ZerodhaClone/hero.png",
+      "/ZerodhaClone/image.png"
+     ],
+     "category": "resume",
+     "features": [
+      "Detailed UI matching Zerodha's Kite platform",
+      "Dashboard with market overview",
+      "Interactive charts and visualizations",
+      "Responsive design for all devices"
+     ],
+     "description": "A clone of Zerodha's trading platform with a focus on user interface and functionality.",
+     "technologies": [
+      "React",
+      "JavaScript",
+      "CSS",
+      "HTML"
+     ],
+     "longDescription": "This project is a clone of Zerodha's popular trading platform, Kite. The frontend has been implemented to closely match the original interface, featuring dashboards, charts, and trading tools. The backend part is currently under development to add real functionality to the interface."
+    },
+    {
+     "id": 6,
+     "demo": "https://irctc-modified.netlify.app",
+     "icon": "CommandLineIcon",
+     "tags": [
+      "UI/UX",
+      "Frontend",
+      "Vibe Code"
+     ],
+     "title": "IRCTC Modified UI",
+     "github": "https://github.com/Hardik74658/irctc-clone",
+     "images": [
+      "/IRCTCModified/hero.png",
+      "/IRCTCModified/image.png"
+     ],
+     "category": "vibe",
+     "features": [
+      "Improved booking flow and user experience",
+      "Modern UI components and design system",
+      "Streamlined navigation structure",
+      "Enhanced mobile experience"
+     ],
+     "description": "A vibe code project aimed at improving the original IRCTC UI design with modern components and streamlined navigation.",
+     "technologies": [
+      "React",
+      "CSS",
+      "JavaScript",
+      "Lovable",
+      "Copilot"
+     ],
+     "longDescription": "IRCTC Modified UI is a vibe code project using Lovable and Copilot aimed at improving the original Indian Railway Catering and Tourism Corporation (IRCTC) user interface. The project focuses on enhancing user experience with modern components, intuitive layouts, and streamlined navigation to make the booking process more efficient and user-friendly."
+    },
+    {
+     "id": 7,
+     "demo": "https://portfolio-projects-gallery.netlify.app",
+     "icon": "CubeIcon",
+     "tags": [
+      "Web Development",
+      "Gallery",
+      "Vibe Code"
+     ],
+     "title": "Portfolio Gallery Showcase",
+     "github": "https://github.com/Hardik74658/PortfolioGallery",
+     "images": [
+      "/PortfolioGalley/hero.png",
+      "/PortfolioGalley/image.png"
+     ],
+     "category": "vibe",
+     "features": [
+      "Modern gallery layout and animations",
+      "Project filtering and sorting options",
+      "Detailed project view with rich media support",
+      "Responsive design for all devices"
+     ],
+     "description": "An online portfolio gallery developed with Lovable, enhanced by ChatGPT-generated insights and custom tweaks.",
+     "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Lovable",
+      "ChatGPT"
+     ],
+     "longDescription": "Portfolio Gallery Showcase is an online gallery platform developed with Lovable and enhanced by ChatGPT-generated insights and custom tweaks. The project showcases a curated collection of various works in a modern, user-friendly layout, with features like filtering, sorting, and detailed view options to provide an optimal viewing experience."
+    },
+    {
+     "id": 8,
+     "demo": "https://passport-seva-clone.netlify.app/",
+     "icon": "DocumentTextIcon",
+     "tags": [
+      "UI/UX",
+      "Government Portal",
+      "Vibe Code"
+     ],
+     "title": "Passport Seva Clone",
+     "github": "https://github.com/Hardik74658/passport-seva-clone",
+     "images": [
+      "/PassportSevaClone/hero.png",
+      "/PassportSevaClone/image.png"
+     ],
+     "category": "vibe",
+     "features": [
+      "Modernized user interface",
+      "Streamlined application process",
+      "Improved form accessibility",
+      "Mobile-responsive design"
+     ],
+     "description": "A redesigned and modernized version of the Passport Seva government portal.",
+     "technologies": [
+      "React",
+      "CSS",
+      "JavaScript",
+      "Vibe Code"
+     ],
+     "longDescription": "This project is a vibe-coded clone of the Indian Passport Seva portal with a focus on improved user experience, modern design, and streamlined navigation. The interface maintains the functionality of the original portal while enhancing visual appeal and usability for passport application services."
+    },
+    {
+     "id": 9,
+     "demo": "https://quantamvista.netlify.app/",
+     "icon": "CpuChipIcon",
+     "tags": [
+      "Animation",
+      "Landing Page",
+      "Vibe Code"
+     ],
+     "title": "Quantum Vista",
+     "github": "https://github.com/Hardik74658/quantum-vista-glow-main",
+     "images": [
+      "/QuantamVista/hero.png",
+      "/QuantamVista/image.png"
+     ],
+     "category": "vibe",
+     "features": [
+      "Smooth scroll animations",
+      "Dynamic visual elements",
+      "Modern design language",
+      "Performance-optimized animations"
+     ],
+     "description": "Beautiful animated landing page for businesses or startups with dynamic visual elements.",
+     "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GSAP",
+      "ScrollTrigger"
+     ],
+     "longDescription": "Quantum Vista is an elegantly designed, visually stunning landing page template for modern businesses and startups. Featuring smooth animations, engaging visual elements, and an optimized user experience, this project demonstrates advanced frontend techniques and creative design approaches."
+    },
+    {
+     "id": 10,
+     "demo": "https://pixel-pro-vibe-coded.netlify.app/",
+     "icon": "ShieldCheckIcon",
+     "tags": [
+      "E-commerce",
+      "Pixel Art",
+      "Vibe Code"
+     ],
+     "title": "Pixel Retro Collectible Haven",
+     "github": "https://github.com/Hardik74658/pixel-retro-collectible-haven-vibe-coded",
+     "images": [
+      "/PixelCollectibleEcommerse/hero.png",
+      "/PixelCollectibleEcommerse/image.png"
+     ],
+     "category": "vibe",
+     "features": [
+      "Pixel art design elements",
+      "Product gallery with filtering",
+      "Collection showcase",
+      "Nostalgic user interface"
+     ],
+     "description": "Design a retro-style platform with pixel art and collectible items e-commerce store.",
+     "technologies": [
+      "React",
+      "CSS",
+      "JavaScript",
+      "Vibe Code"
+     ],
+     "longDescription": "Pixel Retro Collectible Haven is a uniquely designed e-commerce platform that celebrates pixel art and retro collectibles. The website features a nostalgic design language while maintaining modern e-commerce functionality, creating a seamless shopping experience for collectible enthusiasts."
+    },
+    {
+     "id": 11,
+     "demo": "https://connectprovibecoded.netlify.app/",
+     "icon": "ServerIcon",
+     "tags": [
+      "Social Networking",
+      "Professional",
+      "Vibe Code"
+     ],
+     "title": "ConnectPro - LinkedIn Redesigned",
+     "github": "https://github.com/Hardik74658/ConnectPro---Vibe-Coded--",
+     "images": [
+      "/ConnectPro/UserDashboard.png",
+      "/ConnectPro/Recruiterdashboard.png"
+     ],
+     "category": "vibe",
+     "features": [
+      "Enhanced profile UI",
+      "Simplified networking features",
+      "Improved job listing interface",
+      "Modern feed design"
+     ],
+     "description": "Create a profile-focused app for professional networking and job posts.",
+     "technologies": [
+      "React",
+      "CSS",
+      "JavaScript",
+      "Vibe Code"
+     ],
+     "longDescription": "ConnectPro is a reimagined professional networking platform inspired by LinkedIn but with a fresh design approach. The platform focuses on clean profile presentations, enhanced networking features, and an improved job posting experience, all wrapped in a modern, intuitive interface."
+    },
+    {
+     "id": 12,
+     "demo": "https://jade-rolypoly-3ecaf6.netlify.app/",
+     "icon": "CommandLineIcon",
+     "tags": [
+      "Social Media",
+      "Messaging",
+      "Vibe Code"
+     ],
+     "title": "UpVote - Social Media UI",
+     "github": "https://github.com/Hardik74658/UpVote-Vibe-Coded-UI",
+     "images": [
+      "/UpVote/image.png",
+      "/UpVote/profile.png"
+     ],
+     "category": "vibe",
+     "features": [
+      "Minimalist message interface",
+      "Streamlined group chats",
+      "Clean media sharing experience",
+      "Responsive design across devices"
+     ],
+     "description": "Design a minimalist messaging app with group chats and media sharing.",
+     "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Vibe Code"
+     ],
+     "longDescription": "UpVote presents a fresh take on social media interfaces with a minimalist approach to messaging and content sharing. The platform features clean group chat functionality, streamlined media sharing, and an uncluttered interface that prioritizes content and conversation flow."
+    },
+    {
+     "id": 13,
+     "demo": "#",
+     "icon": "DocumentTextIcon",
+     "tags": [
+      "HTML",
+      "CSS",
+      "Educational"
+     ],
+     "title": "Skillshare Landing Page",
+     "github": "https://github.com/Hardik74658/skillshare",
+     "images": [
+      "/skillshare/hero.png",
+      "/skillshare/image.png"
+     ],
+     "category": "basic",
+     "features": [
+      "Clean, responsive design",
+      "Course showcase sections",
+      "Instructor profiles",
+      "Basic CSS animations"
+     ],
+     "description": "A clean, simple landing page for an educational platform built with basic HTML and CSS.",
+     "technologies": [
+      "HTML",
+      "CSS"
+     ],
+     "longDescription": "This project showcases the fundamentals of web development with a clean landing page for an educational platform similar to Skillshare. Built using basic HTML and CSS without frameworks, it demonstrates core web development skills and responsive design techniques."
+    }
+   ],
+   "filters": [
+    "All",
+    "Client Work",
+    "Resume Projects",
+    "Vibe Code",
+    "Web Development",
+    "Data Analysis",
+    "Full Stack"
+   ],
+   "initialCount": 4
+  },
+  "sections": {
+   "about": {
+    "lede": "A closer look at how I think, build and grow.",
+    "title": "Engineering with empathy, shipping with intent",
+    "eyebrow": "About Me",
+    "visible": true
+   },
+   "skills": {
+    "lede": "SAP cloud, full-stack engineering, data and leadership: one coherent toolkit.",
+    "title": "Skills that turn ideas into products",
+    "eyebrow": "Toolkit",
+    "visible": true
+   },
+   "contact": {
+    "lede": "Have a project in mind or want to collaborate? Drop me a message — I'll get back to you soon.",
+    "title": "Let's build something great",
+    "eyebrow": "Contact",
+    "visible": true
+   },
+   "projects": {
+    "lede": "Technical depth, creative problem-solving and obsessive attention to detail.",
+    "title": "Projects with craft in every pixel",
+    "eyebrow": "Selected Work",
+    "visible": true
+   },
+   "experience": {
+    "lede": "From SAP cloud consulting and team leadership at TCS to founding my own studio.",
+    "title": "Where I've made an impact",
+    "eyebrow": "Experience",
+    "visible": true
+   }
+  },
+  "experience": {
+   "items": [
+    {
+     "id": "tcs",
+     "url": "",
+     "icon": "CloudIcon",
+     "role": "Assistant System Engineer Trainee",
+     "tech": [
+      "SAP S/4HANA",
+      "SAP ERP",
+      "DED",
+      "CLD",
+      "SPC",
+      "SAP Web Dispatcher",
+      "SAP Cloud Connector",
+      "Linux",
+      "Team Leadership"
+     ],
+     "company": "Tata Consultancy Services (TCS)",
+     "duration": "Present",
+     "location": "India",
+     "subtitle": "Cloud Technical Consultant (SAP) · Team Lead",
+     "urlLabel": "",
+     "description": [
+      "Working as a Cloud Technical Consultant on SAP, supporting SAP ERP systems and tools including DED, CLD and SPC.",
+      "Hands-on with SAP solutions: SAP S/4HANA, SAP Web Dispatcher and SAP Cloud Connector agents, including their installation and configuration.",
+      "Installing, configuring and administering Linux servers that host SAP workloads.",
+      "Became Team Lead within 3 months of joining: leading the team's day-to-day work and building real management and leadership skills."
+     ]
+    },
+    {
+     "id": "medialabz",
+     "url": "https://themedialabz.vercel.app/",
+     "icon": "SparklesIcon",
+     "role": "Founder",
+     "tech": [
+      "React",
+      "React Three Fiber",
+      "Firebase",
+      "Tailwind CSS",
+      "Motion",
+      "Branding",
+      "Video Editing"
+     ],
+     "company": "TheMediaLabz",
+     "duration": "2026 – Present",
+     "location": "Ahmedabad, Gujarat",
+     "subtitle": "",
+     "urlLabel": "Visit TheMediaLabz",
+     "description": [
+      "Founded and run a branding, content and custom-web studio: logos, Instagram management, posters, reels, custom websites and AI agents.",
+      "Built a table-ordering system for Chai Kaapi Ahmedabad that takes UPI payments with zero gateway fees, plus their posters, creatives and reels.",
+      "Launched TheWedLabs, a wedding invitation website product with 50+ WedSites delivered.",
+      "Designed and built client sites such as an animated video-editor portfolio for Karan Suthar."
+     ]
+    },
+    {
+     "id": "grownited-fs",
+     "url": "https://foundersnexus.netlify.app/",
+     "icon": "CodeBracketIcon",
+     "role": "Full Stack Developer Intern",
+     "tech": [
+      "FastAPI",
+      "React",
+      "MongoDB",
+      "NextJS"
+     ],
+     "company": "Grownited Pvt. Ltd.",
+     "duration": "Jan 2025 – Apr 2025",
+     "location": "Ahmedabad, Gujarat",
+     "subtitle": "",
+     "urlLabel": "View Project",
+     "description": [
+      "Built a full-stack web application using FastAPI for backend services combined with modern frontend frameworks.",
+      "Contributed to Founders Nexus—a platform connecting startup founders with mentors, investors, and resources.",
+      "Maintenance of repos and deployment: Frontend Repo: foundersNexusFrontend, Backend Repo: foundersNexusBackend"
+     ]
+    },
+    {
+     "id": "grownited-da",
+     "url": "",
+     "icon": "ChartBarIcon",
+     "role": "Data Analyst Intern",
+     "tech": [
+      "Python",
+      "Power BI",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "JIRA",
+      "React/NextJS"
+     ],
+     "company": "Grownited Pvt. Ltd.",
+     "duration": "June 2024 – July 2024",
+     "location": "Ahmedabad, Gujarat",
+     "subtitle": "",
+     "urlLabel": "",
+     "description": [
+      "Extracted and processed data from PDF orders using advanced Python scripting.",
+      "Analyzed sales trends, customer behavior, and product performance with Power BI and SQL.",
+      "Employed hypothesis testing and statistical analysis in Google Colab using Pandas and NumPy.",
+      "Streamlined workflows with JIRA and presented findings via a professionally designed React/NextJS website."
+     ]
+    }
+   ],
+   "availability": "Currently at TCS · Building TheMediaLabz"
+  }
  },
  "updatedAt": 1795841541175
 }
