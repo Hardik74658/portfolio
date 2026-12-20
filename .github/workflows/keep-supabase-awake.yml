@@ -1,0 +1,26 @@
+name: Keep Supabase awake
+
+# Supabase pauses free projects after about a week without activity.
+# This reads the public content row once a day so the project stays active.
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read content from Supabase
+        run: |
+          set -a; . ./.env.production; set +a
+          if [ -z "$VITE_SUPABASE_URL" ]; then echo "Supabase not configured"; exit 0; fi
+          curl -fsS --max-time 30 \
+            -H "apikey: $VITE_SUPABASE_PUBLISHABLE_KEY" \
+            -H "Authorization: Bearer $VITE_SUPABASE_PUBLISHABLE_KEY" \
+            "$VITE_SUPABASE_URL/rest/v1/content?key=eq.main&select=updated_at" \
+            && echo " ok"

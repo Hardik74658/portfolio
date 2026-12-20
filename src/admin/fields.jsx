@@ -20,7 +20,7 @@ const move = (arr, from, to) => {
   return next;
 };
 
-const isImage = (url = '') => /\.(png|jpe?g|webp|gif|svg|avif)(\?|$)/i.test(url) || /\/image\/upload\//.test(url) || /convex\.cloud\/api\/storage/.test(url);
+const isImage = (url = '') => /\.(png|jpe?g|webp|gif|svg|avif)(\?|$)/i.test(url) || /\/image\/upload\//.test(url) || /\/storage\/v1\/object\/public\//.test(url);
 
 function useUpload() {
   const upload = useContext(UploadContext);

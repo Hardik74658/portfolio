@@ -1,24 +1,15 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useMutation, useQuery } from 'convex/react';
 import {
   ArrowTopRightOnSquareIcon, ArrowRightOnRectangleIcon, CheckCircleIcon,
   ExclamationTriangleIcon, LockClosedIcon, ArrowPathIcon, ArrowDownTrayIcon,
   ArrowUpTrayIcon,
 } from '@heroicons/react/24/outline';
-import { api } from '../../convex/_generated/api';
+import { cmsConfigured, useLiveContent, useSession, signIn, signOut, saveContent, resetContent, uploadFile } from '../lib/cms';
 import { DEFAULT_CONTENT, mergeContent } from '../data/defaultContent';
 import { TABS } from './schema';
 import { Field, UploadContext } from './fields';
 
-const TOKEN_KEY = 'portfolio-admin-token';
 const clone = (x) => JSON.parse(JSON.stringify(x));
-
-function readToken() {
-  try { return localStorage.getItem(TOKEN_KEY) || ''; } catch { return ''; }
-}
-function writeToken(t) {
-  try { t ? localStorage.setItem(TOKEN_KEY, t) : localStorage.removeItem(TOKEN_KEY); } catch { /* ignore */ }
-}
 
 /** Keeps search engines away and gives the tab a neutral title. */
 function usePrivatePage() {
@@ -36,20 +27,18 @@ function usePrivatePage() {
 
 export default function AdminPage() {
   usePrivatePage();
-  const [token, setToken] = useState(readToken);
-  const valid = useQuery(api.auth.check, token ? { token } : 'skip');
-
-  const signOut = useCallback(() => { writeToken(''); setToken(''); }, []);
-  useEffect(() => { if (token && valid === false) signOut(); }, [token, valid, signOut]);
+  const session = useSession();
 
   return (
     <div className="min-h-screen bg-[#f6f4ef] font-sans text-ink-900">
-      {!token || valid === false ? (
-        <Login onToken={(t) => { writeToken(t); setToken(t); }} />
-      ) : valid === undefined ? (
+      {!cmsConfigured ? (
+        <Centered>The editor is not connected to a database yet.</Centered>
+      ) : session === undefined ? (
         <Centered><Spinner /> Checking session…</Centered>
+      ) : session === null ? (
+        <Login />
       ) : (
-        <Editor token={token} onSignOut={signOut} />
+        <Editor />
       )}
     </div>
   );
@@ -57,8 +46,7 @@ export default function AdminPage() {
 
 /* --------------------------------- login --------------------------------- */
 
-function Login({ onToken }) {
-  const login = useMutation(api.auth.login);
+function Login() {
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
@@ -68,9 +56,8 @@ function Login({ onToken }) {
     if (!password) return;
     setBusy(true); setError('');
     try {
-      const res = await login({ password });
-      if (res.ok) onToken(res.token);
-      else setError(res.error);
+      const res = await signIn(password);
+      if (!res.ok) setError(res.error);
     } catch (err) {
       setError(err.message || 'Could not sign in');
     } finally {
@@ -107,13 +94,8 @@ function Login({ onToken }) {
 
 /* --------------------------------- editor -------------------------------- */
 
-function Editor({ token, onSignOut }) {
-  const live = useQuery(api.content.get);
-  const save = useMutation(api.content.save);
-  const reset = useMutation(api.content.reset);
-  const logout = useMutation(api.auth.logout);
-  const genUpload = useMutation(api.content.generateUploadUrl);
-  const fileUrl = useMutation(api.content.fileUrl);
+function Editor() {
+  const live = useLiveContent();
 
   const [draft, setDraft] = useState(null);
   const [baseline, setBaseline] = useState(null);
@@ -124,8 +106,8 @@ function Editor({ token, onSignOut }) {
 
   // Load the saved content once; later live updates don't clobber edits in progress.
   useEffect(() => {
-    if (live === undefined || draft) return;
-    const initial = clone(mergeContent(live?.data));
+    if (live.status !== 'ready' || draft) return;
+    const initial = clone(mergeContent(live.content?.data));
     setDraft(initial);
     setBaseline(JSON.stringify(initial));
   }, [live, draft]);
@@ -155,7 +137,7 @@ function Editor({ token, onSignOut }) {
     if (!draft || saving) return;
     setSaving(true);
     try {
-      await save({ token, data: draft });
+      await saveContent(draft);
       setBaseline(JSON.stringify(draft));
       flash('ok', 'Saved. Your site is updated live.');
     } catch (err) {
@@ -164,7 +146,7 @@ function Editor({ token, onSignOut }) {
       setSaving(false);
     }
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [draft, saving, token, save]);
+  }, [draft, saving]);
 
   useEffect(() => {
     const onKey = (e) => {
@@ -174,19 +156,16 @@ function Editor({ token, onSignOut }) {
     return () => window.removeEventListener('keydown', onKey);
   }, [doSave]);
 
-  const upload = useCallback(async (file) => {
-    if (file.size > 20 * 1024 * 1024) throw new Error('File is larger than 20 MB');
-    const url = await genUpload({ token });
-    const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': file.type || 'application/octet-stream' }, body: file });
-    if (!res.ok) throw new Error('Upload failed');
-    const { storageId } = await res.json();
-    return await fileUrl({ token, storageId });
-  }, [genUpload, fileUrl, token]);
+  const upload = uploadFile;
 
   const active = TABS.find((t) => t.id === tab);
   const siteUrl = useMemo(() => import.meta.env.BASE_URL || '/', []);
 
-  if (!draft) return <Centered><Spinner /> Loading content…</Centered>;
+  if (!draft) {
+    return live.status === 'failed'
+      ? <Centered>Could not reach the database. Reload the page to try again.</Centered>
+      : <Centered><Spinner /> Loading content…</Centered>;
+  }
 
   const setSection = (v) => setDraft((d) => ({ ...d, [active.path]: v }));
 
@@ -202,7 +181,7 @@ function Editor({ token, onSignOut }) {
             <div className="leading-tight">
               <p className="font-display font-semibold">Portfolio editor</p>
               <p className="text-xs text-ink-500">
-                {dirty ? 'Unsaved changes' : live?.updatedAt ? `Saved ${new Date(live.updatedAt).toLocaleString()}` : 'Showing built-in content (nothing saved yet)'}
+                {dirty ? 'Unsaved changes' : live.content?.updatedAt ? `Saved ${new Date(live.content.updatedAt).toLocaleString()}` : 'Showing built-in content (nothing saved yet)'}
               </p>
             </div>
           </div>
@@ -211,7 +190,7 @@ function Editor({ token, onSignOut }) {
           </a>
           <button
             type="button"
-            onClick={async () => { if (dirty && !window.confirm('Sign out and lose unsaved changes?')) return; try { await logout({ token }); } catch { /* ignore */ } onSignOut(); }}
+            onClick={async () => { if (dirty && !window.confirm('Sign out and lose unsaved changes?')) return; try { await signOut(); } catch { /* ignore */ } }}
             className="inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-sm font-medium text-ink-600 hover:bg-ink-900/[0.06]"
           >
             <ArrowRightOnRectangleIcon className="h-4 w-4" /> Sign out
@@ -288,7 +267,7 @@ function Editor({ token, onSignOut }) {
               onReset={async () => {
                 if (!window.confirm('Delete all saved edits? The live site will go back to the built-in content right away. This cannot be undone (export a backup first).')) return;
                 try {
-                  await reset({ token });
+                  await resetContent();
                   const fresh = clone(DEFAULT_CONTENT);
                   setDraft(fresh);
                   setBaseline(JSON.stringify(fresh));

@@ -1,8 +1,8 @@
 import React, { createContext, useContext, useEffect, useMemo } from 'react';
-import { useQuery } from 'convex/react';
-import { api } from '../../convex/_generated/api';
+import { useLiveContent } from '../lib/cms';
 import { DEFAULT_CONTENT, mergeContent } from '../data/defaultContent';
 import { withBase } from '../data/projects';
+import SNAPSHOT from '../data/snapshot.json';
 
 const CACHE_KEY = 'portfolio-content-v1';
 const ContentContext = createContext(DEFAULT_CONTENT);
@@ -35,23 +35,26 @@ function resolveAssets(content) {
 }
 
 /**
- * Supplies live site content. Saved content (from the admin page) streams in
- * from Convex; until it arrives we show the last cached copy, then defaults.
- * `null` from Convex means nothing was saved yet, so defaults are used.
+ * Supplies site content. Saved content (from the editor) streams in from
+ * Supabase. Until it arrives, or if the database can't be reached, the site
+ * shows the browser's last cached copy, else the snapshot bundled at build
+ * time, so a backend outage never blanks the page.
  */
 export function ContentProvider({ children }) {
-  const live = useQuery(api.content.get);
+  const live = useLiveContent();
 
   useEffect(() => {
-    if (live === undefined) return;
+    if (live.status !== 'ready') return;
     try {
-      if (live) localStorage.setItem(CACHE_KEY, JSON.stringify(live.data));
+      if (live.content) localStorage.setItem(CACHE_KEY, JSON.stringify(live.content.data));
       else localStorage.removeItem(CACHE_KEY);
     } catch { /* storage unavailable: fine */ }
   }, [live]);
 
   const value = useMemo(() => {
-    const source = live === undefined ? readCache() : live?.data;
+    const source = live.status === 'ready'
+      ? live.content?.data
+      : (readCache() ?? SNAPSHOT?.data);
     return resolveAssets(mergeContent(source));
   }, [live]);
 
